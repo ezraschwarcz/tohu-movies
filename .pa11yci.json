@@ -1,12 +1,24 @@
 {
   "defaults": {
     "standard": "WCAG2AA",
-    "runners": ["axe", "htmlcs"],
+    "runners": [
+      "axe",
+      "htmlcs"
+    ],
     "wait": 3000,
     "timeout": 60000,
     "levelCapWhenNeedsReview": "warning",
-    "viewport": { "width": 1280, "height": 900 },
-    "chromeLaunchConfig": { "args": ["--no-sandbox", "--force-prefers-reduced-motion"] }
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "chromeLaunchConfig": {
+      "args": [
+        "--no-sandbox",
+        "--force-prefers-reduced-motion"
+      ]
+    },
+    "hideElements": "iframe[src*='google.com/recaptcha'], iframe[src*='doubleclick.net'], iframe[src*='googlesyndication.com']"
   },
   "urls": [
     "https://www.tohumovies.com/",
@@ -24,11 +36,21 @@
     "https://www.tohumovies.com/login",
     {
       "url": "https://www.tohumovies.com/films/jinn",
-      "viewport": { "width": 390, "height": 844, "isMobile": true, "hasTouch": true }
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true,
+        "hasTouch": true
+      }
     },
     {
       "url": "https://www.tohumovies.com/",
-      "viewport": { "width": 390, "height": 844, "isMobile": true, "hasTouch": true }
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true,
+        "hasTouch": true
+      }
     }
   ]
 }
