@@ -1,5 +1,4 @@
 {
-  "path": "https://www.tohumovies.com/",
   "recurse": true,
   "concurrency": 10,
   "timeout": 20000,

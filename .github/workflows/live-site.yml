@@ -21,6 +21,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+      # Google's ad script adds hidden frames (reCAPTCHA, DoubleClick) that lack
+      # a title; they're Google's code, not Tohu's, so .pa11yci.json skips them.
       - run: npx --yes pa11y-ci@5 --config .pa11yci.json
 
   lighthouse:
@@ -42,7 +44,9 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: npx --yes linkinator@6 --config linkinator.config.json
+      # The address goes on the command line; linkinator 6.3 stopped reading it
+      # from the config file.
+      - run: npx --yes linkinator@6 https://www.tohumovies.com/ --config linkinator.config.json
 
   database:
     name: Database locked to visitors
