@@ -239,7 +239,7 @@ The code replaces the single `index.html` in the GitHub repo
 src/
   app/
     layout.tsx            Root layout: fonts, metadata, AdSense script
-    page.tsx              Home (hero + continue watching + grid), revalidate 60s
+    page.tsx              Home (hero + continue watching + grid), revalidate 1h
     globals.css           Imports the styles in src/styles, in order
     films/[slug]/page.tsx Film detail: generateStaticParams + dynamicParams
     login/page.tsx        Sign in / sign up (server page, form in HTML)

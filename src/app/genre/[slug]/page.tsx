@@ -7,7 +7,7 @@ import { getFilms, getRatings } from "@/lib/films";
 import { allGenres, filmsInGenre } from "@/lib/collections";
 import { SITE_URL } from "@/lib/site";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   const films = await getFilms();

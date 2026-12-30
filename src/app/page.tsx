@@ -9,12 +9,13 @@ import FilmGrid from "@/components/FilmGrid";
 import HomePrompts from "@/components/HomePrompts";
 
 /** Home page. Films and shared ratings come from Supabase at request
- *  time (cached 60s); a film added to the database appears within that
+ *  time (cached an hour); a film added in the control room appears at once,
+ *  and one added straight in the database appears within that
  *  window without a rebuild.
  *  Note: the revalidate value is a literal on purpose. Route segment
  *  config is read by static analysis, and an imported constant is
  *  flagged as an unsupported value at build time. */
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },

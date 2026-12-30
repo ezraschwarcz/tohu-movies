@@ -6,7 +6,7 @@ import type { Film, RatingsRecord } from "./types";
 /** How often the film list, a film page, and the ratings are revalidated
  *  (seconds). A film added to Supabase appears on the site within this
  *  window; a brand-new film page renders on demand on first visit. */
-export const REVALIDATE_SECONDS = 60;
+export const REVALIDATE_SECONDS = 3600;
 
 const FILM_COLUMNS =
   "slug,title,year,genre,director,cast_text,rating,runtime_minutes,synopsis,warnings,playback_id,created_at";

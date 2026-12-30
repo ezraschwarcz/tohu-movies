@@ -33,7 +33,7 @@ import WatchlistButton from "@/components/WatchlistButton";
  *  Note: the revalidate value is a literal on purpose. Route segment
  *  config is read by static analysis, and an imported constant is
  *  flagged as an unsupported value at build time. */
-export const revalidate = 60;
+export const revalidate = 3600;
 export const dynamicParams = true;
 
 export async function generateStaticParams() {
