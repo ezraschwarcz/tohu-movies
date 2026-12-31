@@ -8,7 +8,7 @@ import { createSupabaseClient } from "@/lib/supabase";
  *  joined, and their approved comments. Nothing private: no email, no
  *  watchlist, no viewing history. Banned members have no public page.
  *  Kept out of search results; it exists for members, not for Google. */
-export const revalidate = 60;
+export const revalidate = 3600;
 
 type PublicProfile = {
   id: string;

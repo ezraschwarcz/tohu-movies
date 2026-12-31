@@ -7,7 +7,7 @@ import { getFilms, getRatings } from "@/lib/films";
 import { allPeople } from "@/lib/people";
 import { SITE_URL } from "@/lib/site";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   return allPeople(await getFilms()).map((p) => ({ slug: p.slug }));

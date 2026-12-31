@@ -7,7 +7,7 @@ import { getFilms, getRatings } from "@/lib/films";
 import { COLLECTIONS, collectionFilms } from "@/lib/collections";
 import { SITE_URL } from "@/lib/site";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return COLLECTIONS.map((c) => ({ slug: c.slug }));
