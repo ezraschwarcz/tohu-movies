@@ -10,3 +10,13 @@ reason = "picomatch: slowdown on crafted file patterns. Only used by lint and bu
 id = "GHSA-g3hv-75wg-m249"
 ignoreUntil = 2027-02-17
 reason = "minimatch: slowdown on crafted file patterns. Only used by the phone app's build tools; not shipped in the app."
+
+[[IgnoredVulns]]
+id = "GHSA-ph72-6qx5-m2gq"
+ignoreUntil = 2027-02-17
+reason = "glob: fixed only in version 15, but Sentry's build plugin requires version 14. Only runs while the site is being built; not shipped to visitors."
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-02-17
+reason = "minimatch: fixed only in version 11, but Expo's build tools require version 10. Only used by the phone app's build tools; not shipped in the app."
